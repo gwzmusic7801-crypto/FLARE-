@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PulseQueue</string>
+    <string name="browser_title">Instagram Verify</string>
+    <string name="fab_api_label">⚙ API</string>
+    <string name="fab_api_content_desc">Open pr.social API configuration sheet</string>
+    <string name="nav_setup">Setup</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_logs">Logs</string>
+    <string name="setup_instagram_section">Instagram Session</string>
+    <string name="setup_cookie_label">Instagram Cookie Header</string>
+    <string name="setup_cookie_placeholder">sessionid=...; csrftoken=...; ds_user_id=...; mid=...</string>
+    <string name="setup_verify_button">Verify</string>
+    <string name="setup_pr_section">pr.social API</string>
+    <string name="setup_base_url_label">API Base URL</string>
+    <string name="setup_token_label">API Token</string>
+    <string name="setup_test_button">Test</string>
+    <string name="setup_limits_section">Automation Pace &amp; Thresholds</string>
+    <string name="setup_save_continue">Save &amp; Continue</string>
+    <string name="dashboard_open_browser">Open browser</string>
+    <string name="dashboard_start">Start</string>
+    <string name="dashboard_pause">Pause</string>
+    <string name="dashboard_resume">Resume</string>
+    <string name="dashboard_stop">Stop</string>
+    <string name="dashboard_recent_events">Recent Events</string>
+    <string name="logs_title">Action Log</string>
+    <string name="logs_clear_queue">Clear Queue</string>
+    <string name="api_sheet_title">pr.social API config</string>
+    <string name="api_sheet_test">Test connection</string>
+    <string name="api_sheet_save">Save</string>
+    <string name="api_sheet_cancel">Cancel</string>
+    <string name="api_sheet_saved">Saved</string>
+    <string name="notification_channel_name">Automation Engine</string>
+    <string name="notification_channel_desc">Shows live follow and unfollow queue status</string>
+    <string name="notification_missing_token">⚠ pr.social token missing — tap to configure</string>
+    <string name="notification_action_pause">Pause</string>
+    <string name="notification_action_resume">Resume</string>
+    <string name="notification_action_stop">Stop</string>
+</resources>

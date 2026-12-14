@@ -1,0 +1,6 @@
+{
+  "name": "PulseQueue",
+  "description": "Autonomous Instagram follow/unfollow queue manager powered by pr.social tasks and local Room tracking",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
